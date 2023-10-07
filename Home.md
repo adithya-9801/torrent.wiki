@@ -20,9 +20,31 @@ _BitTorrent peer-to-peer (P2P) protocol finds users with files other users want 
 
 d.Tracker’s status.
 
-e.DHT status
+![image](https://github.com/adithya-9801/torrent/assets/103358857/5f87f7ea-d839-42e9-a735-75d1132d4203)
 
-f.Identify other peers involved in the communication 
+_The "tracker" of a P2P system is used to lookup which peers hold (or partially hold) a given object. There are various designs for the tracker function, from a single-server tracker, to multiple-server tracker system, to DHT-based serverless systems._
 
-g.Try to identify the name of the file downloaded.
+
+e.DHT status:
+
+![image](https://github.com/adithya-9801/torrent/assets/103358857/831e0f75-dd8b-4358-ab2a-412e3765f52f)
+
+_The Distributed Hash Table (DHT) network is a feature in uTorrent that allows us to download torrents from other users who have not shared their torrent file. By enabling DHT, we can improve the stability of the torrent downloads and increase the number of sources for our file._
+
+
+f. Identify other peers involved in the communication 
+
+![image](https://github.com/adithya-9801/torrent/assets/103358857/b2e824d2-c61c-415e-a8cd-99b29955f21d)
+
+
+g. Try to identify the name of the file downloaded.
+
+
+2. Try to export the 20% of data you have captured as traffic in Wireshark while downloading filesin Torrent.
+
+
+(i) After the Download completes and when it starts seeding, open the Wireshark and analyze the information being transferred in that traffic. Document the difference in Network traffic. 
+
+![image](https://github.com/adithya-9801/torrent/assets/103358857/e56aee16-dd43-4f5b-ae8c-b7012f58b61e)
+
  
