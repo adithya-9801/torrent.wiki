@@ -39,12 +39,34 @@ f. Identify other peers involved in the communication
 
 g. Try to identify the name of the file downloaded.
 
+![image](https://github.com/adithya-9801/torrent/assets/103358857/189a311e-8a85-4dfc-8240-a5eb1ee1a1c7)
 
-2. Try to export the 20% of data you have captured as traffic in Wireshark while downloading filesin Torrent.
+
+_In the filter, we can filter out 200-OK responses and see the data of the website._
+
+_We can also see metadata of the file being transferred in the form of hash in the UDP filter_
+
+
+![image](https://github.com/adithya-9801/torrent/assets/103358857/3217a573-ed62-4760-b7b2-9059e438bc44)
+
+
+
+
+2. Try to export the 20% of data you have captured as traffic in Wireshark while downloading files in Torrent.
+
+
+![image](https://github.com/adithya-9801/torrent/assets/103358857/8e6d751d-87e9-42e4-a413-0a4f2313f6a3)
+
 
 
 (i) After the Download completes and when it starts seeding, open the Wireshark and analyze the information being transferred in that traffic. Document the difference in Network traffic. 
 
 ![image](https://github.com/adithya-9801/torrent/assets/103358857/e56aee16-dd43-4f5b-ae8c-b7012f58b61e)
+
+
+![image](https://github.com/adithya-9801/torrent/assets/103358857/e0a663d4-b8fc-45de-ad58-643714b56fe5)
+
+
+_Seeders mainly upload pieces of the file to other peers, and the uploading traffic is usually more consistent_
 
  
